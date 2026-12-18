@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaunchReel — Cinematic product launch films for SaaS teams</title>
+  <meta name="description" content="LaunchReel turns a product brief into a cinematic launch film and motion-design storyboard. Preview in the browser, refine every scene, and export a WebM film plus shot list.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&family=Libre+Baskerville:wght@700&family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&family=Space+Grotesk:wght@500;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/launchreel.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html" aria-label="LaunchReel home">
+        <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="3" y="6" width="34" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+          <rect x="7.2" y="10.2" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="7.2" y="18.3" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="7.2" y="26.4" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="10.2" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="18.3" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="26.4" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <path d="M16.6 14.2v11.6L27.2 20 16.6 14.2z" fill="#4F46E5"/>
+        </svg>
+        <span>LaunchReel</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="app.html">Open Studio</a>
+        <a class="btn btn-primary" href="#waitlist">Join Waitlist</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Motion studio for SaaS launches</div>
+          <h1>Turn a product brief into a cinematic launch film in minutes</h1>
+          <p class="lead">LaunchReel is a browser studio for founders and product marketers. Paste the brief, shape a six-scene storyboard, preview genuine motion graphics on a live canvas, and export a launch film without booking an agency or opening After Effects.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="app.html">Launch the Studio</a>
+            <a class="btn btn-dark" href="#waitlist">Join Waitlist</a>
+          </div>
+          <p class="hero-note">Runs locally in your browser. No account, API key, or install required.</p>
+        </div>
+        <div class="preview-frame" aria-label="Live launch film preview">
+          <div class="preview-chrome">
+            <div class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>PulseLedger · Sample Project · autoplay</span>
+          </div>
+          <canvas id="heroCanvas" width="1280" height="720"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="wrap">
+        <div class="kicker">The launch-video stall</div>
+        <h2>SaaS launches still wait on a film nobody has time to make.</h2>
+        <p class="section-lead">The product is ready. The Product Hunt date is on the calendar. The launch video is the piece that slips, because the usual paths are expensive, technical, or both.</p>
+        <div class="problem-grid">
+          <article class="card">
+            <div class="icon-pill">01</div>
+            <h3>Motion agencies</h3>
+            <p>A polished launch film from a motion studio typically costs $5k–$15k+ and takes weeks of briefing, boards, and revisions. Most seed-stage teams cannot spend that before the first campaign.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">02</div>
+            <h3>After Effects</h3>
+            <p>Timeline tools are powerful and unforgiving. Founders who can write a sharp one-liner still lose days learning keyframes, easing, and export settings.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">03</div>
+            <h3>Code-based motion</h3>
+            <p>Programmatic video frameworks can look beautiful, but they assume an engineer is available to direct scenes, timing, and renders. Marketing should not need a pull request to change a headline.</p>
+          </article>
+        </div>
+        <div class="vs-launchreel">
+          <strong>LaunchReel keeps the film in the browser.</strong>
+          You get a directed storyboard, a live motion player, brand controls, and a downloadable WebM — without a production crew, a specialist timeline, or a custom render pipeline.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" style="background: var(--paper-2);">
+      <div class="wrap">
+        <div class="kicker">Studio capabilities</div>
+        <h2>Everything a launch film needs, in one static workspace.</h2>
+        <p class="section-lead">Six concrete tools for turning positioning into a watchable sequence your team can edit, preview, and ship.</p>
+        <div class="feature-grid">
+          <article class="card">
+            <div class="icon-pill">01</div>
+            <h3>Brief-to-Storyboard Generator</h3>
+            <p>Enter a product name, one-liner, audience, three features, optional proof, and a CTA. LaunchReel writes a tailored six-scene launch arc you can edit immediately.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">02</div>
+            <h3>Live 60fps Motion Canvas</h3>
+            <p>Watch kinetic type, SaaS UI mockups, metric counters, cursor spotlights, and scene transitions play on an HTML5 canvas with transport controls and a scrubber.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">03</div>
+            <h3>Brand Kit &amp; Typography Controls</h3>
+            <p>Set the product name, monogram, accent colors, theme preset, and type pairing. The player restyles every scene so the film feels like your product, not a template dump.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">04</div>
+            <h3>Multi-Format Aspect Ratios</h3>
+            <p>Switch between 16:9 for Product Hunt and YouTube, 1:1 for X and LinkedIn, and 9:16 for Reels and Shorts. Layouts reflow instead of letterboxing a single master.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">05</div>
+            <h3>Voiceover &amp; Shot-List Script Editor</h3>
+            <p>Edit badge, headline, subheadline, voiceover, duration, and transition for every scene. Export a timestamped production script your editor or founder can record against.</p>
+          </article>
+          <article class="card">
+            <div class="icon-pill">06</div>
+            <h3>Browser WebM Video &amp; JSON Export</h3>
+            <p>Record the canvas to a real .webm file with MediaRecorder, copy the shot list, and export or import the full project JSON. Work stays on your machine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="kicker">How it works</div>
+        <h2>Three steps from brief to launch film.</h2>
+        <div class="steps">
+          <article class="card">
+            <div class="step-num">1</div>
+            <h3>Paste your product brief</h3>
+            <p>Start from a sample SaaS launch or open a new film. Add the name, promise, audience, features, proof, and CTA. LaunchReel drafts the storyboard in one click.</p>
+          </article>
+          <article class="card">
+            <div class="step-num">2</div>
+            <h3>Fine-tune scenes, pacing &amp; brand kit</h3>
+            <p>Rewrite headlines, stretch a beat from two to eight seconds, change a transition, and lock colors and type. The canvas updates as you edit.</p>
+          </article>
+          <article class="card">
+            <div class="step-num">3</div>
+            <h3>Export your launch film &amp; shot list</h3>
+            <p>Play the sequence through, download a WebM, and take the markdown shot list into voiceover, ads, or a Product Hunt gallery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" style="background: var(--paper-2);">
+      <div class="wrap">
+        <div class="kicker">Pricing</div>
+        <h2>Plans sized for a first launch and a full studio calendar.</h2>
+        <p class="section-lead">Use the studio today in local preview. Paid tiers below describe the intended commercial packaging.</p>
+        <div class="price-grid">
+          <article class="card price-card">
+            <h3>Starter</h3>
+            <div class="price">$0 <span>/ month</span></div>
+            <p>For a founder shipping one launch film.</p>
+            <ul>
+              <li>Brief-to-storyboard generator</li>
+              <li>Live canvas preview</li>
+              <li>16:9, 1:1, and 9:16 layouts</li>
+              <li>WebM and shot-list export</li>
+            </ul>
+            <a class="btn btn-ghost" href="app.html">Open Studio</a>
+          </article>
+          <article class="card price-card featured">
+            <h3>Growth</h3>
+            <div class="price">$29 <span>/ month</span></div>
+            <p>For product marketers running launches every quarter.</p>
+            <ul>
+              <li>Unlimited local projects</li>
+              <li>Brand kit presets and type pairings</li>
+              <li>Scene duplication and reordering</li>
+              <li>JSON project import and export</li>
+            </ul>
+            <a class="btn btn-primary" href="#waitlist">Join Waitlist</a>
+          </article>
+          <article class="card price-card">
+            <h3>Studio</h3>
+            <div class="price">$79 <span>/ month</span></div>
+            <p>For teams that need a repeatable launch system.</p>
+            <ul>
+              <li>Shared brand libraries</li>
+              <li>Priority format presets</li>
+              <li>Team shot-list handoff</li>
+              <li>Early access to voiceover sync</li>
+            </ul>
+            <a class="btn btn-ghost" href="#waitlist">Join Waitlist</a>
+          </article>
+        </div>
+        <p class="pricing-note">Illustrative / hypothetical pricing — subject to change before general release.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="kicker">FAQ</div>
+        <h2>Practical questions from launch week.</h2>
+        <div class="faq-list" id="faqList">
+          <article class="faq-item">
+            <button type="button">Can I export a real video from the browser?<span>+</span></button>
+            <div class="answer">Yes. The studio records the canvas with <code>canvas.captureStream(30)</code> and <code>MediaRecorder</code>, then downloads a .webm file. If a browser cannot record, LaunchReel shows a fallback message and you can still export the shot list and project JSON.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Which aspect ratios are supported?<span>+</span></button>
+            <div class="answer">The player switches among 16:9 for Product Hunt and YouTube, 1:1 for X and LinkedIn, and 9:16 for Reels and Shorts. Scene layouts adapt to the frame instead of stretching a single crop.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Can I keep the film on brand?<span>+</span></button>
+            <div class="answer">The Brand Kit tab controls product name, logo monogram, primary and secondary accents, theme preset, and typography pairing. Changes apply live to the canvas player.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Do I need to write code or install software?<span>+</span></button>
+            <div class="answer">No. LaunchReel is a static site. Open it in a modern browser, edit scenes in the inspector, and export. There is no build step, backend, or API key.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Can I use exported films commercially?<span>+</span></button>
+            <div class="answer">Yes. Films, scripts, and project files you create in LaunchReel are yours to use in product launches, ads, sales decks, and social posts. Sample projects are included so you can study the format; replace the copy with your own before publishing.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button">Where is my work stored?<span>+</span></button>
+            <div class="answer">Projects, scene edits, and waitlist signups are saved in your browser with localStorage. Nothing is uploaded to a LaunchReel server. Clearing site data removes those local files.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section waitlist" id="waitlist">
+      <div class="wrap waitlist-card">
+        <div>
+          <div class="eyebrow">Early access</div>
+          <h2>Join the LaunchReel waitlist</h2>
+          <p>Tell us who you are and we will keep a local record of your early-access request. This preview stores the form in your browser so you can try the flow before hosted accounts exist.</p>
+          <p class="local-note">Local preview mode — saved in your browser</p>
+        </div>
+        <form id="waitlistForm" novalidate>
+          <label for="waitlistName">Name</label>
+          <input id="waitlistName" name="name" autocomplete="name" required placeholder="Alex Rivera">
+          <label for="waitlistEmail">Email</label>
+          <input id="waitlistEmail" name="email" type="email" autocomplete="email" required placeholder="alex@company.com">
+          <label for="waitlistRole">Role / Company</label>
+          <input id="waitlistRole" name="role" autocomplete="organization" required placeholder="Founder, Northline Studio">
+          <div style="margin-top:16px;">
+            <button class="btn btn-amber" type="submit">Join Waitlist</button>
+          </div>
+          <p class="form-status" id="waitlistStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="3" y="6" width="34" height="28" rx="6" stroke="#F6F1E8" stroke-width="2"/>
+          <rect x="7.2" y="10.2" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="7.2" y="18.3" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="7.2" y="26.4" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="10.2" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="18.3" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <rect x="29.4" y="26.4" width="3.4" height="3.4" rx="0.7" fill="#E8A317"/>
+          <path d="M16.6 14.2v11.6L27.2 20 16.6 14.2z" fill="#6366F1"/>
+        </svg>
+        <span>LaunchReel</span>
+      </a>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="app.html">Open Studio</a>
+        <button type="button" data-modal="privacyModal">Privacy Policy</button>
+        <button type="button" data-modal="termsModal">Terms of Service</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="modal">
+      <h2 id="privacyTitle">Privacy Policy</h2>
+      <p>This placeholder policy describes the local preview of LaunchReel. The site does not operate a backend, create accounts, or send waitlist entries to a server. Names, emails, roles, projects, and scene edits stay in your browser through localStorage.</p>
+      <p>If hosted analytics or accounts are added later, this page will be replaced with a full policy covering collection, retention, and contact details. Until then, you can clear LaunchReel data by clearing site storage for this origin.</p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+    <div class="modal">
+      <h2 id="termsTitle">Terms of Service</h2>
+      <p>This placeholder terms page covers the LaunchReel preview. The studio is provided as a static browser tool for drafting launch films, storyboards, and shot lists. Sample projects are fictional demonstrations.</p>
+      <p>You are responsible for the claims, trademarks, and footage you publish. Illustrative pricing is not an offer to sell a subscription. A complete commercial agreement will replace this placeholder before general release.</p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/samples.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
